@@ -1,0 +1,29 @@
+[
+  {"user_id":"12345",
+    "name":"Lakshit Khandelwal",
+    "hashedPassword":"abc12345",
+    "tickets_booked": [
+      {
+        "source": "Ajmer",
+        "destination": "Bangaluru",
+        "date_of_travel": "2025-11-06T18:30:00Z",
+        "train": {
+          "train_id": "jp-ngp-exp",
+          "train_no": 12345,
+          "seats": [
+            [0,0,0,0,0,0],
+            [0,0,0,0,0,0],
+            [0,0,0,0,0,0],
+            [0,0,0,0,0,0],
+            [0,0,0,0,0,0]
+          ],
+          "stations": {
+            "Ajmer": "18:50:00",
+            "Nagpur": "22:50:00",
+            "Bangaluru": "05:50:00"
+          }
+        }
+      }
+    ]
+  }
+]
